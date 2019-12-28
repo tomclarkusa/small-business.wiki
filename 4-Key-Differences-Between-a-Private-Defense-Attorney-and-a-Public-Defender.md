@@ -1,0 +1,16 @@
+<p>If you  are facing criminal charges in Fort Worth, you may be wondering whether you  should hire a <a href="https://g.page/fort-worth-criminal-defense-law">Fort Worth criminal defense lawyer</a> or  whether you should go with the public defender. It&rsquo;s a big decision, and it  could change your life. You should weigh your options carefully before making a  big decision, especially when your freedom and future are on the line. </p>
+<p>  There  are some benefits to going with a private defense attorney, and there are some  benefits to going with a public defender. To learn more about which option  would be best for you, learn some of the key differences between the two types  of lawyers. </p>
+<p>  <strong><em>4 Important Differences Between a  Private Criminal Lawyer and a Public Defender</em></strong></p>
+<p>  There  are many differences between these two types of defense options, but we&rsquo;ve  narrowed things down to four main differences.&nbsp; </p>
+<p>  <strong>Price </strong></p>
+<p>  One of  the main differences between public defenders and criminal defense attorneys is  the cost. Many people choose a public defender based on price alone. In fact,  most people would probably prefer to hire a private criminal defense lawyer if  they thought they could afford to do so. </p>
+<p>  The  reason that public defenders are free is because they work for the state. They  are appointed by the court, and you don&rsquo;t pay for them. Free doesn&rsquo;t  necessarily mean that a public defender is the best option for you. You may  want to talk to a criminal defense attorney to see if they can work out payment  arrangements with you.&nbsp; </p>
+<p>  <em><strong>They  say you get what you pay for. If a public defender is free, what are you  getting? </strong></em></p>
+<p>  <strong>Resources </strong></p>
+<p>  Criminal  defense attorneys work for a law firm or own a law firm, and they often have  the financial resources needed to investigate, gather evidence, and win your  criminal case. The public defender&rsquo;s office doesn&rsquo;t have a lot of resources or  money to spend on your case. They may not have any resources, and they simply  do the best they can. <br />
+  The one  thing that a public defender does have is close access to other government  workers. They likely know a lot about how the court system is run, because they  work closely with the judges and state prosecutors. </p>
+<p>  <strong>Time </strong></p>
+<p>  Public  defenders are often overworked, because they don&rsquo;t get to choose how many cases  to take on. They must take every case assigned to them, whether they have the  time for them or not. This means that they won&rsquo;t likely have much time to spend  on your case. You probably won&rsquo;t get much specialized attention. </p>
+<p>  A criminal  defense lawyer does have the time to focus on your case, because they can be  choosy about what cases they want to take. </p>
+<p>  <strong>Passion </strong></p>
+<p>  Private  defense attorneys get to choose their practice area. It&rsquo;s safe to say they will  choose the one they&rsquo;re passionate about. Many public defenders are assigned a  practice area, often on a rotating schedule. That means they may not have  passion for the practice area, and they may not even be familiar with it  because they often change assignments. </p>
